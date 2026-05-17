@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #b32a2a;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+section {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+h2 {
+  font-faimly: 'Arial Black', Arial, sans-serif;
+    color: #0cac21;
+}
+p1 {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+}
